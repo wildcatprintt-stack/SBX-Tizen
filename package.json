@@ -1,0 +1,17 @@
+{
+  "name": "sbx-tizen",
+  "version": "1.1.0",
+  "description": "SBX: free film and series catalogue with online players and torrents",
+  "packageType": "app",
+  "appName": "SBX",
+  "appPath": "app/index.html",
+  "serviceFile": "app/service.js",
+  "keys": [
+    "MediaPlayPause",
+    "MediaPlay",
+    "MediaPause",
+    "MediaStop",
+    "MediaFastForward",
+    "MediaRewind"
+  ]
+}
